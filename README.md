@@ -40,4 +40,4 @@ Then visit http://localhost:8000.
 - **Text:** edit `index.html` directly. Each section is marked with a comment (`<!-- Services -->`, `<!-- Work -->`, …).
 - **Colours and fonts:** change the variables at the top of `styles.css`.
 - **Contact email:** search for `hello@slipwaystudio.co.uk` in `index.html`.
-- **LinkedIn link:** in the footer of `index.html`, replace `https://www.linkedin.com/` with your company page URL.
+- **LinkedIn link:** in the footer of `index.html` (currently https://www.linkedin.com/company/slipwaystudio).
