@@ -1,0 +1,31 @@
+# Slipway Studio
+
+> Slipway Studio is an independent product studio in the UK that designs, builds and launches apps, websites and custom software for businesses. It is run by Fin Mount, Founder & Principal Product Engineer, who handles every project from first idea to launch day.
+
+Slipway works with local small businesses, startups and established companies. Every project has one engineer the whole way through: the person a client talks to on day one designs it, writes the code and launches it. Projects are quoted as a fixed price, with extra work charged at a day rate, and ongoing support is offered as monthly care plans.
+
+Contact: hello@slipwaystudio.co.uk
+
+## Services
+
+- [Apps](https://slipwaystudio.co.uk/#services): iPhone, Android and web apps, including booking, ordering and membership apps, customer portals, and App Store and Google Play launches
+- [Websites](https://slipwaystudio.co.uk/#services): business and marketing websites, online shops, and sites with content the client can edit themselves
+- [Custom software](https://slipwaystudio.co.uk/#services): internal tools that replace spreadsheets, including dashboards, reporting, workflow and admin tools, automations and integrations
+
+## How a project runs
+
+- [Process](https://slipwaystudio.co.uk/#process): three stages. Scope: agree what to build, the timeline and the price before work starts. Build: short cycles with a demo every week. Launch: the project goes live, with support continuing afterwards.
+
+## Work
+
+- [Triage](https://dsotriage.com): a news aggregator for DevSecOps, cloud and application security professionals that rebuilds hourly from public feeds and ranks stories by importance
+- [Breachle](https://breachle.com): a daily cybersecurity puzzle game with four rounds each day
+
+## About
+
+- [About Fin Mount](https://slipwaystudio.co.uk/#about): founder and principal product engineer; also leads operations teams, which shapes software built around how businesses actually run
+- [Start a project](https://slipwaystudio.co.uk/#contact): get in touch by email at hello@slipwaystudio.co.uk
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/company/slipwaystudio): Slipway Studio company page
